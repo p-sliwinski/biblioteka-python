@@ -1,0 +1,14 @@
+[
+    {
+        "student_id": "173810",
+        "name": "Jan Kowalski",
+        "borrowed_books": [
+            "Clean Code"
+        ]
+    },
+    {
+        "student_id": "370092",
+        "name": "Amadeusz",
+        "borrowed_books": []
+    }
+]

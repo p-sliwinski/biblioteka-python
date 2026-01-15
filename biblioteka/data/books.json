@@ -1,0 +1,177 @@
+[
+    {
+        "title": "Python od podstaw",
+        "author": "Mark Lutz",
+        "year": 2020,
+        "pages": 1200,
+        "copies": 5
+    },
+    {
+        "title": "Automate the Boring Stuff with Python",
+        "author": "Al Sweigart",
+        "year": 2019,
+        "pages": 592,
+        "copies": 4
+    },
+    {
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "year": 2008,
+        "pages": 464,
+        "copies": 2
+    },
+    {
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "year": 1999,
+        "pages": 352,
+        "copies": 3
+    },
+    {
+        "title": "JavaScript: The Good Parts",
+        "author": "Douglas Crockford",
+        "year": 2008,
+        "pages": 176,
+        "copies": 4
+    },
+    {
+        "title": "Eloquent JavaScript",
+        "author": "Marijn Haverbeke",
+        "year": 2018,
+        "pages": 472,
+        "copies": 5
+    },
+    {
+        "title": "You Don't Know JS",
+        "author": "Kyle Simpson",
+        "year": 2017,
+        "pages": 278,
+        "copies": 4
+    },
+    {
+        "title": "Fluent Python",
+        "author": "Luciano Ramalho",
+        "year": 2021,
+        "pages": 1014,
+        "copies": 2
+    },
+    {
+        "title": "Effective Python",
+        "author": "Brett Slatkin",
+        "year": 2020,
+        "pages": 480,
+        "copies": 3
+    },
+    {
+        "title": "Python Cookbook",
+        "author": "David Beazley",
+        "year": 2013,
+        "pages": 706,
+        "copies": 2
+    },
+    {
+        "title": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "year": 2009,
+        "pages": 1312,
+        "copies": 2
+    },
+    {
+        "title": "Algorithms",
+        "author": "Robert Sedgewick",
+        "year": 2011,
+        "pages": 955,
+        "copies": 2
+    },
+    {
+        "title": "Design Patterns",
+        "author": "Erich Gamma",
+        "year": 1994,
+        "pages": 395,
+        "copies": 3
+    },
+    {
+        "title": "Refactoring",
+        "author": "Martin Fowler",
+        "year": 2018,
+        "pages": 448,
+        "copies": 3
+    },
+    {
+        "title": "Cracking the Coding Interview",
+        "author": "Gayle Laakmann McDowell",
+        "year": 2015,
+        "pages": 687,
+        "copies": 2
+    },
+    {
+        "title": "Head First Design Patterns",
+        "author": "Eric Freeman",
+        "year": 2020,
+        "pages": 694,
+        "copies": 3
+    },
+    {
+        "title": "Learning Python",
+        "author": "Mark Lutz",
+        "year": 2013,
+        "pages": 1648,
+        "copies": 2
+    },
+    {
+        "title": "Think Python",
+        "author": "Allen B. Downey",
+        "year": 2016,
+        "pages": 300,
+        "copies": 4
+    },
+    {
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "year": 2019,
+        "pages": 544,
+        "copies": 5
+    },
+    {
+        "title": "Data Science from Scratch",
+        "author": "Joel Grus",
+        "year": 2019,
+        "pages": 406,
+        "copies": 3
+    },
+    {
+        "title": "Deep Learning",
+        "author": "Ian Goodfellow",
+        "year": 2016,
+        "pages": 800,
+        "copies": 2
+    },
+    {
+        "title": "Artificial Intelligence",
+        "author": "Stuart Russell",
+        "year": 2010,
+        "pages": 1152,
+        "copies": 2
+    },
+    {
+        "title": "Computer Networks",
+        "author": "Andrew S. Tanenbaum",
+        "year": 2011,
+        "pages": 960,
+        "copies": 2
+    },
+    {
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "year": 2018,
+        "pages": 976,
+        "copies": 2
+    },
+    {
+        "title": "Structure and Interpretation of Computer Programs",
+        "author": "Harold Abelson",
+        "year": 1996,
+        "pages": 657,
+        "copies": 2
+    }
+]
